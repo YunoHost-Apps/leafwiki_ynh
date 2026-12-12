@@ -7,7 +7,7 @@ name = "LeafWiki"
 description.en = "Wiki with markdown stored on disk"
 description.fr = "Wiki avec markdown stockés sur disque"
 
-version = "0.15.1~ynh1"
+version = "0.15.2~ynh1"
 
 maintainers = ["DeMiro5001"]
 
@@ -63,10 +63,10 @@ ram.runtime = "50M"
     in_subdir = false
     extract = false
     rename = "leafwiki"
-    amd64.url = "https://github.com/perber/leafwiki/releases/download/v0.15.1/leafwiki-v0.15.1-linux-amd64"
-    amd64.sha256 = "e63d5ea190507d40a4c9764e3734c3886a0ec5c956e2de4d01f5d2cbf71e080a"
-    arm64.url = "https://github.com/perber/leafwiki/releases/download/v0.15.1/leafwiki-v0.15.1-linux-arm64"
-    arm64.sha256 = "275761defb1d92bf2d55c9d94972150a7b207fbe4e3df71363def13f69334469"
+    amd64.url = "https://github.com/perber/leafwiki/releases/download/v0.15.2/leafwiki-v0.15.2-linux-amd64"
+    amd64.sha256 = "45063047bddee358bb28bac5053ce034b673f9044b36d172ad48fb902cbfc0dc"
+    arm64.url = "https://github.com/perber/leafwiki/releases/download/v0.15.2/leafwiki-v0.15.2-linux-arm64"
+    arm64.sha256 = "c6ec377da7a53b0ecef8dbdd5f9a629e5c745395da945d14b484d18367aa6788"
 
     autoupdate.strategy = "latest_github_release"
     autoupdate.asset.amd64 = "leafwiki-v\\d+\\.\\d+\\.\\d+\\-linux-amd64$"
